@@ -1,7 +1,6 @@
 {
   "name": "@cra-risk-management/ui",
   "version": "1.0.0",
-  "private": true,
   "type": "module",
   "main": "./dist/ui.cjs",
   "module": "./dist/ui.js",
